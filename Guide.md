@@ -19,4 +19,8 @@ Once you select your competition, you're presented with several configuration/ma
 
 Groupifier has been built with this matter in mind, so the feature is already implemented, one more part is needed though. That part being a new results-entry platform that would store the live results in a new format on the WCA website during the competition, so that tools like Groupifier have an easy access to the results. Such platform is currently under development (see [`wca-live`](https://github.com/thewca/wca-live)). Until it's ready Groupifier is limited to first rounds only.
 
+## Any way to try it out in a test environment?
+
+Sure! Take a look at the [[Playground]] section.
+
 If you have any questions, go ahead and email me at [jonatanklosko@gmail.com](mailto:jonatanklosko@gmail.com).
