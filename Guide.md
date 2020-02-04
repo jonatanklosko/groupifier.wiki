@@ -17,7 +17,7 @@ Once you select your competition, you're presented with several configuration/ma
 
 ## What about subsequent rounds?
 
-Groupifier has been built with this matter in mind, so the feature is already implemented, one more part is needed though. That part being a new results-entry platform that would store the live results in a new format on the WCA website during the competition, so that tools like Groupifier have an easy access to the results. Such platform is currently under development (see [`wca-live`](https://github.com/thewca/wca-live)). Until it's ready Groupifier is limited to first rounds only.
+Groupifier has been built with this matter in mind and it allows you to assign tasks and print scorecards whenever subsequent rounds are open during the competition. The only requirement here is for the results platform to save results to the WCA website and the recommended [WCA Live](https://live.worldcubeassociation.org) does just that! When using WCA Live make sure to **synchronize** after opening any new round. You can find more information in the WCA Live [Guide](https://github.com/thewca/wca-live/wiki/Guide).
 
 ## Any way to try it out in a test environment?
 
