@@ -4,7 +4,7 @@ The [WCA staging server](https://staging.worldcubeassociation.org) is a clone of
 
 ## Use with Groupifier
 
-It's possible to use Groupifier with the staging server for testing purposes, the only thing you need to do is to append a `?staging=true` query parameter to the Groupifier URL (click [here](https://jonatanklosko.github.io/groupifier-next?staging=true)). Now when you click *Sign in*, you get redirected to the WCA staging and can sign as any user of your choice!
+It's possible to use Groupifier with the staging server for testing purposes, the only thing you need to do is to append a `?staging=true` query parameter to the Groupifier URL (click [here](https://groupifier.jonatanklosko.com/?staging=true)). Now when you click *Sign in*, you get redirected to the WCA staging and can sign as any user of your choice!
 
 ## What can I actually do with it?
 
